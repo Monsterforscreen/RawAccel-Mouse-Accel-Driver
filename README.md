@@ -28,4 +28,4 @@ Get the latest stable build, installation instructions, and release notes from t
 👉 **[Download from Releases](../../releases)**
 
 *Make sure to follow the installation guide provided in the release package to set up the driver correctly on your system.*
-                                          
+                                           
